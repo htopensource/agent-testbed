@@ -1,0 +1,1 @@
+from qwen_agent_ext.tools.extensions import ExternalApiTool

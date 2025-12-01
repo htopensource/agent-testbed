@@ -1,0 +1,15 @@
+psutil~=7.0.0
+torch~=2.6.0
+
+uvicorn~=0.34.0
+fastapi~=0.115.11
+qwen-agent[rag,code_interpreter,gui,mcp]==0.0.26
+pydantic~=2.11.7
+ipykernel~=6.29.5
+python-docx~=1.1.2
+pymupdf4llm~=0.0.21
+gradio==5.23.1
+json5~=0.10.0
+openai~=1.75.0
+minio~=7.2.15
+openpyxl~=3.1.5
